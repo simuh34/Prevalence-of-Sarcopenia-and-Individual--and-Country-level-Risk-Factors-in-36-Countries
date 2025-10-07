@@ -1,0 +1,2 @@
+# Prevalence-of-Sarcopenia-and-Individual--and-Country-level-Risk-Factors-in-36-Countries
+Multi-country study examining sarcopenia prevalence across 36 countries using pooled data (N=144,226). Applies EWGSOP2 criteria revealing substantial variation (2.1%-17.4%) with higher prevalence in middle-income countries. Includes complete code for prevalence estimation and multi-level analysis of individual and country-level risk factors.
